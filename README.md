@@ -104,7 +104,7 @@ TODO — descomente cada linha quando o repositório estiver público, com READM
 $ ./status --now
   ▶  Fraud intelligence analytics @ VIVO (Python + SQL + SSIS)
   ▶  Studying ML applied to fraud: temporal splits, class imbalance, XGBoost
-  ▶  Building a public fraud-detection project on synthetic data
+  ▶  Building projects in Python, APIs and automation
   ▶  Computer Science @ UniFECAF — 4th semester
 ```
 
